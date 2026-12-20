@@ -5,4 +5,11 @@ a version https://github.com/creeper14off/Survival-on-Island/releases/tag/10.0
 
 
 
-<iframe width="110" height="200" src="https://www.myinstants.com/instant/fart/embed/" frameborder="0" scrolling="no"></iframe>
+
+
+
+
+
+
+
+https://www.myinstants.com/instant/fart/embed/
