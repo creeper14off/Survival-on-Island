@@ -3,6 +3,11 @@ Survival on an Island is a homebrew game I created with the help of the AI ​�
 
 I have created this survival game set on an island, where you can build structures and explore the map; it’s a very large open world for the PS Vita, which I have optimized as much as possible. The game is still in development.
 #
+
+<img width="956" height="540" alt="Capture d&#39;écran 2026-12-21 122411" src="https://github.com/user-attachments/assets/11063188-79b4-4c48-a9d2-5899070199c9" />
+
+
+#
 For now, there are 3 islands, but I think I’ll add a 4th—feel free to share your ideas!
 #
 a version https://github.com/creeper14off/Survival-on-Island/releases/tag/10.0
