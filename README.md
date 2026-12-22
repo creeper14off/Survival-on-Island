@@ -10,6 +10,10 @@ Survival on Island is an original homebrew game developed by creeper14off for Pl
 Official distribution through platforms such as VitaDB and Brewology is permitted.
 #
 
+<img width="128" height="128" alt="ZeeResizer-8bit" src="https://github.com/user-attachments/assets/e4c9b942-0ce3-4d4d-b007-02275d5215e8" />
+
+
+#
 <img width="956" height="540" alt="Capture d&#39;écran 2026-12-21 122411" src="https://github.com/user-attachments/assets/11063188-79b4-4c48-a9d2-5899070199c9" />
 
 
